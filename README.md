@@ -56,7 +56,7 @@ I studied **E-Commerce (Digital Economy)** at Tashkent State University of Econo
 ## Languages & Core ML
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,sql,java"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn"/>
 </p>
 
 ---
@@ -64,12 +64,12 @@ I studied **E-Commerce (Digital Economy)** at Tashkent State University of Econo
 ## Backend, UI & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,aws,docker,nginx,linux"/>
 </p>
 
 <p>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
+  <img src="https://shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
 ---
@@ -77,14 +77,14 @@ I studied **E-Commerce (Digital Economy)** at Tashkent State University of Econo
 ## AI / Retrieval / Agent Tools
 
 <p>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
+  <img src="https://shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
+  <img src="https://shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://shields.io/badge/Cohere_Rerank-39594D?style=for-the-badge"/>
+  <img src="https://shields.io/badge/RAGAS-0E75B6?style=for-the-badge"/>
+  <img src="https://shields.io/badge/Tavily-0F172A?style=for-the-badge"/>
+  <img src="https://shields.io/badge/Notion_Sync-000000?style=for-the-badge&logo=notion&logoColor=white"/>
 </p>
 
 ---
@@ -92,7 +92,7 @@ I studied **E-Commerce (Digital Economy)** at Tashkent State University of Econo
 # ⚙️ Tools
 
 <p>
-  <img src="https://skillicons.dev"/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,postman,apple"/>
 </p>
 
 ---
@@ -161,7 +161,7 @@ Benchmarked on 30 `UZ` / `RU` / `EN` questions (`eval/dataset.jsonl`): `0.969` f
 
 **Endpoints**
 
-- `https://duckdns.org`
+- `https://hybrid-rag/duckdns.org`
 - `https://duckdns.org`
 - Docker & GitHub Actions CI
 
@@ -175,7 +175,7 @@ Benchmarked on 30 `UZ` / `RU` / `EN` questions (`eval/dataset.jsonl`): `0.969` f
 
 | Repository | Description |
 |------------|-------------|
-| 🤖 [Production-RAG-application](https://github.com) | Trilingual (`UZ` / `RU` / `EN`) hybrid RAG & LangGraph agent on AWS EC2 |
+| 🤖 [Production-RAG-application](https://github.com/Azizbek-Abdulla/Production-RAG-application) | Trilingual (`UZ` / `RU` / `EN`) hybrid RAG & LangGraph agent on AWS EC2 |
 
 ---
 
@@ -199,17 +199,17 @@ If a cached or retrieved match is borderline, verify against the source and call
 # 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com">
-    <img src="https://shields.io"/>
+  <a href="https://linkedin.com/in/Azizbek-Abdulla">
+    <img src="https://shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com">
-    <img src="https://shields.io"/>
+  <a href="https://github.com/Azizbek-Abdulla">
+    <img src="https://shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://duckdns.org">
-    <img src="https://shields.io"/>
+  <a href="https://hybrid-rag.duckdns.org">
+    <img src="https://shields.io/badge/Live_Demo-0E75B6?style=for-the-badge&logo=amazonaws&logoColor=white"/>
   </a>
-  <a href="https://t.me">
-    <img src="https://shields.io"/>
+  <a href="https://t.me/Azizbek-Abdulla">
+    <img src="https://shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
 </p>
 
@@ -221,6 +221,6 @@ If a cached or retrieved match is borderline, verify against the source and call
 
 If you find `Production-RAG-application` useful, consider giving it a ⭐ and following along.
 
-<img src="https://vercel.app"/>
+<img src="https://hybrid-rag.duckdns.org"/>
 
 </p>
