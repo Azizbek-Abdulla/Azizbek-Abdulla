@@ -77,7 +77,7 @@ I studied **E-Commerce (Digital Economy)** at Tashkent State University of Econo
 ## AI / Retrieval / Agent Tools
 
 <p>
-  <img src="https://shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/langgraph"/>
   <img src="https://shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
   <img src="https://shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
   <img src="https://shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
