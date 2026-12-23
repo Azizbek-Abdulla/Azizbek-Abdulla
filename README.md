@@ -1,9 +1,9 @@
 # <p align="center">Hi 👋, I'm Azizbek Abdullayev</p>
 
 <p align="center">
-  <img src="https://komarev.com"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
+  <img src="https://komarev.com/ghpvc/?username=Azizbek-Abdulla&label=Profile+Views&style=for-the-badge&color=0e75b6"/>
+  <img src="https://img.shields.io/github/followers/Azizbek-Abdulla?style=for-the-badge"/>
+  <img src="https://img.shields.io/github/stars/Azizbek-Abdulla?affiliations=OWNER&style=for-the-badge"/>
 </p>
 
 ---
@@ -56,7 +56,7 @@ I studied **E-Commerce (Digital Economy)** at Tashkent State University of Econo
 ## Languages & Core ML
 
 <p>
-  <img src="https://skillicons.dev"/>
+  <img src="https://skillicons.dev/icons?i=python,sql,java"/>
 </p>
 
 ---
